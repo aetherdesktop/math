@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.aether.Math</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Math</name>
+  <summary>Modern and elegant calculator</summary>
+  <description>
+    <p>
+      Math is a modern and elegant calculator application built with GTK4 and LibAdwaita.
+      It offers a clean interface and robust expression parsing.
+    </p>
+    <ul>
+      <li>Basic arithmetic operations</li>
+      <li>Persistent calculation history</li>
+      <li>Adaptive design for all screen sizes</li>
+      <li>Full keyboard support</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">org.aether.Math.desktop</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Main window</caption>
+      <image>https://github.com/aetherdesktop/math/raw/main/screenshot.png</image>
+    </screenshot>
+  </screenshots>
+  <url type="homepage">https://github.com/aetherdesktop/math</url>
+  <url type="bugtracker">https://github.com/aetherdesktop/math/issues</url>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="0.1.0" date="2026-05-02" />
+  </releases>
+</component>

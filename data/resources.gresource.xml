@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/org/aether/Math">
+    <file compressed="true">ui/window.ui</file>
+    <file compressed="true">ui/history-entry.ui</file>
+    <file>style.css</file>
+    <file alias="icons/scalable/apps/org.aether.Math.svg">org.aether.Math.svg</file>
+    <file alias="locale/ru/LC_MESSAGES/math.mo">locale/ru.mo</file>
+  </gresource>
+</gresources>

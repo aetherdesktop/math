@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Math
+Comment=Calculator
+Type=Application
+Exec=org.aether.Math
+Icon=org.aether.Math
+Terminal=false
+Categories=GNOME;GTK;Utility;Calculator;
+StartupNotify=true
+MimeType=
+Keywords=Calculator;Math;Arithmetic;

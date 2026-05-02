@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Math 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/aetherdesktop/math/issues\n"
+"POT-Creation-Date: 2026-04-20 19:00+0300\n"
+"PO-Revision-Date: 2026-04-20 19:00+0300\n"
+"Last-Translator: AnmiTaliDev <anmitalidev@nuros.org>\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/app.rs:98
+msgid "Math"
+msgstr "Math"
+
+#: data/ui/window.ui:21
+msgid "History"
+msgstr "История"
+
+#: data/ui/window.ui:185
+msgid "Clear History"
+msgstr "Очистить историю"
+
+#: data/ui/window.ui:214
+msgid "_About Math"
+msgstr "_О приложении"
+
+#: src/window.rs:170
+msgid "Error"
+msgstr "Ошибка"
+
+#: src/window.rs:182
+msgid "Result copied to clipboard"
+msgstr "Результат скопирован в буфер обмена"
